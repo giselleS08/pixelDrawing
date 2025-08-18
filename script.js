@@ -38,7 +38,7 @@ function setup() {
   };
         startButton = new Sprite();
         startButton.img = spriteArt(findingPixelText, 19, palette1);
-       startButton.pos={x:300, y: 300};
+       startButton.pos={x:325, y: 300};
         startButton.rotation =0;
         startButton.collider = "kinematic";
 }
