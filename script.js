@@ -6,7 +6,7 @@ function setup() {
 
 
   let findingPixelText = `
-  bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
+  ..bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
   bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
   bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
   bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb
