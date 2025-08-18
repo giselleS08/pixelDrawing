@@ -24,7 +24,5 @@ function setup() {
 
 
 function draw() {
-  noStroke()
-  fill(random(colorlist));
-  ellipse(mouseX, mouseY, 25, 25);
+ 
 }
