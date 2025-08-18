@@ -37,8 +37,8 @@ function setup() {
     f:color(255,93,0)//word color like black for visibility
   };
         startButton = new Sprite();
-        startButton.img = spriteArt(findingPixelText, 18, palette1);
-       startButton.pos={x:300, y: 400};
+        startButton.img = spriteArt(findingPixelText, 19, palette1);
+       startButton.pos={x:300, y: 300};
         startButton.rotation =0;
         startButton.collider = "kinematic";
 }
